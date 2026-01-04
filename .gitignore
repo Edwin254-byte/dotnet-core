@@ -1,0 +1,46 @@
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# .NET build outputs
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+
+# Common Debug/Release folders
+Debug/
+Release/
+
+# Visual Studio / VS for Mac
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.ide
+
+# VS Code workspace-local files (optional; keep settings if team-shared)
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# JetBrains Rider / IntelliJ
+.idea/
+
+# EF Core generated intermediates are in obj/ (already ignored)
+# If you generate a SQLite DB locally, ignore it:
+GameStore.db
+*.db
+*.db-shm
+*.db-wal
+
+# ASP.NET Core local environment files (keep appsettings.json, ignore dev-specific)
+GameStore.Api/appsettings.Development.json
+
+# Static web assets & Razor build outputs (covered by obj/)
+# Node/NPM (if you add frontend later)
+node_modules/
